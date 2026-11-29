@@ -1,0 +1,18 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "An LMS backend project for a demo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "backend",
+    "lms"
+  ],
+  "author": "Victor Olubunmi",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1"
+  }
+}
